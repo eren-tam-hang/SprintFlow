@@ -1,0 +1,13 @@
+# Optional: run MongoDB locally for development
+# Usage: docker-compose up -d
+# Then set MONGO_URI=mongodb://localhost:27017/sprintflow in backend/.env
+services:
+  mongodb:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+
+volumes:
+  mongodb_data:
